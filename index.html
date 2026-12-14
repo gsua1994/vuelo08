@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vuelo 08 · Apicultura Artesana en Salce (Montaña de León)</title>
+  <meta name="description" content="Vuelo 08: miel de montaña, polen multifloral, velas de cera, detalles personalizados y visitas al colmenar en Salce, Cordillera Cantábrica (León)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #FAF7F2;
+      --bg-warm: #F3EDE2;
+      --bg-card: #FFFFFF;
+      --text-main: #2A241E;
+      --text-muted: #5F564B;
+      --gold: #C88A2B;
+      --gold-dark: #A56E1B;
+      --gold-soft: #F7EBD5;
+      --terracotta: #B85A3A;
+      --mountain-green: #3D5A45;
+      --mountain-blue: #3B556E;
+      --heather: #6E4A66;
+      --border: #E5DDD0;
+      --shadow-sm: 0 4px 14px rgba(42, 36, 30, 0.06);
+      --shadow-md: 0 12px 32px rgba(42, 36, 30, 0.12);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Fraunces', Georgia, serif;
+      line-height: 1.2;
+    }
+
+    /* Header & Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 1rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .logo-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--terracotta), var(--gold));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: 'Fraunces', serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+
+    .logo-text {
+      font-family: 'Fraunces', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .logo-sub {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--text-main);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.35rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--gold);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(200, 138, 43, 0.28);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--gold-dark);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-warm);
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.28);
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1EBE5D;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4rem 0 3.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--gold-soft);
+      color: var(--gold-dark);
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      color: var(--text-main);
+      margin-bottom: 1.1rem;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      margin-bottom: 1.75rem;
+      max-width: 56ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .hero-highlights span strong {
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    /* Real Photo Slots */
+    .photo-slot {
+      position: relative;
+      background: linear-gradient(145deg, #EFE8DC 0%, #E3D8C6 100%);
+      border: 2px dashed #C7B9A5;
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .photo-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-slot.has-image {
+      border: none;
+    }
+
+    .photo-slot-placeholder {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .photo-slot-placeholder svg {
+      width: 34px;
+      height: 34px;
+      color: var(--gold-dark);
+      opacity: 0.85;
+    }
+
+    .photo-slot-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    .photo-slot-hint {
+      font-size: 0.8rem;
+      max-width: 26ch;
+    }
+
+    .hero-photo {
+      aspect-ratio: 4 / 3;
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Mountain Divider */
+    .mountain-divider {
+      width: 100%;
+      line-height: 0;
+      margin-top: 1rem;
+    }
+
+    .mountain-divider svg {
+      width: 100%;
+      height: 54px;
+      display: block;
+    }
+
+    /* Sections */
+    section {
+      padding: 4.5rem 0;
+    }
+
+    .section-warm {
+      background-color: var(--bg-warm);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 2.75rem;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--terracotta);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    /* About / Nuestro Trabajo */
+    .work-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .work-photo {
+      aspect-ratio: 4 / 3;
+    }
+
+    .values-list {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .value-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem 1.2rem;
+      display: flex;
+      gap: 0.9rem;
+      align-items: flex-start;
+    }
+
+    .value-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      margin-top: 0.42rem;
+      flex-shrink: 0;
+    }
+
+    /* Products Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.65rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-photo {
+      aspect-ratio: 4 / 3;
+      border-radius: 0;
+      border: none;
+      border-bottom: 1px dashed #C7B9A5;
+    }
+
+    .card-photo.has-image {
+      border-bottom: none;
+    }
+
+    .card-body {
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .card-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: var(--bg-warm);
+      color: var(--mountain-green);
+      margin-bottom: 0.65rem;
+    }
+
+    .card-tag.season {
+      background: #E8F0EA;
+      color: var(--mountain-green);
+    }
+
+    .card h3 {
+      font-size: 1.32rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 1rem;
+    }
+
+    .formats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .format-chip {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.3rem 0.7rem;
+      border-radius: 8px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .price-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+    }
+
+    /* Audience / A quien acompañamos */
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .audience-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+    }
+
+    .audience-card h3 {
+      font-size: 1.22rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .audience-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    .season-banner {
+      margin-top: 2rem;
+      background: var(--bg-card);
+      border-left: 4px solid var(--mountain-green);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Contact & Footer */
+    .contact-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 2.25rem;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2rem;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 0.85rem;
+      margin-top: 1.25rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.96rem;
+    }
+
+    .contact-item a {
+      color: var(--text-main);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      color: var(--gold-dark);
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #241F1A;
+      color: #D8CFC2;
+      padding: 2.5rem 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    /* Modal / Ventana Rapida de Consulta */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 24, 19, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--bg-card);
+      border-radius: 20px;
+      width: 100%;
+      max-width: 490px;
+      padding: 1.75rem;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.24);
+      position: relative;
+      max-height: 92vh;
+      overflow-y: auto;
+      animation: modalIn 0.18s ease-out;
+    }
+
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1.1rem;
+      right: 1.1rem;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-cream);
+      color: var(--text-main);
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .modal h3 {
+      font-size: 1.45rem;
+      margin-bottom: 0.35rem;
+      padding-right: 2rem;
+    }
+
+    .modal-subtitle {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--text-main);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-cream);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: #fff;
+    }
+
+    .modal-actions {
+      display: grid;
+      gap: 0.65rem;
+      margin-top: 1.25rem;
+    }
+
+    .copy-feedback {
+      font-size: 0.84rem;
+      color: var(--mountain-green);
+      font-weight: 600;
+      text-align: center;
+      min-height: 1.2em;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .work-grid,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      nav a.hide-mobile {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo">
+        <div class="logo-badge">08</div>
+        <div>
+          <span class="logo-text">VUELO 08</span>
+          <span class="logo-sub">Salce · Montaña de León</span>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#trabajo" class="hide-mobile">Nuestro trabajo</a>
+        <a href="#productos" class="hide-mobile">Productos y visitas</a>
+        <a href="#experiencias" class="hide-mobile">A quién acompañamos</a>
+        <a href="#contacto" class="hide-mobile">Contacto</a>
+        <button type="button" class="btn btn-primary" onclick="openConsultModal('Consulta general')">
+          Consultar precio
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">Apicultura artesana · Salce, Cordillera Cantábrica</div>
+          <h1>De la colmena al consumidor, en plena montaña de León</h1>
+          <p>
+            En <strong>Vuelo 08</strong> cuidamos unas 350 colmenas en Salce (León) desde 2021, en un entorno natural libre de contaminación y pesticidas. Solo vendemos la miel que producimos en nuestra propia explotación.
+          </p>
+          <div class="hero-actions">
+            <a href="#productos" class="btn btn-primary">Ver productos y experiencias</a>
+            <button type="button" class="btn btn-secondary" onclick="openConsultModal('Consulta sobre productos o visitas')">
+              Consultar precio por WhatsApp
+            </button>
+          </div>
+          <div class="hero-highlights">
+            <span><strong>Desde 2021</strong> en Salce (León)</span>
+            <span><strong>~350 colmenas</strong> de montaña</span>
+            <span><strong>100 % natural</strong> sin pesticidas</span>
+          </div>
+        </div>
+
+        <!-- SLOT FOTO REAL PRINCIPAL -->
+        <!-- Para poner tu foto real: añade la clase "has-image" al div y sustituye el div .photo-slot-placeholder por <img src="img/portada-vuelo08.jpg" alt="Colmenar y paisajes de Vuelo 08 en Salce"> -->
+        <div class="photo-slot hero-photo">
+          <div class="photo-slot-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="4" width="18" height="16" rx="3"/>
+              <circle cx="8.5" cy="9.5" r="1.5"/>
+              <path d="M21 16l-5-5L5 20"/>
+            </svg>
+            <span class="photo-slot-title">Espacio para foto real principal</span>
+            <span class="photo-slot-hint">Coloca aquí una foto real de tus tarros o del colmenar en Salce (ej. <code>img/portada.jpg</code>)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Separador inspirado en el perfil de montañas de Vuelo 08 -->
+      <div class="mountain-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path fill="#B85A3A" fill-opacity="0.22" d="M0,65 L240,22 L520,58 L840,14 L1160,52 L1440,24 L1440,80 L0,80 Z"></path>
+          <path fill="#3D5A45" fill-opacity="0.24" d="M0,72 L340,34 L690,64 L1030,26 L1440,60 L1440,80 L0,80 Z"></path>
+          <path fill="#F3EDE2" d="M0,76 L410,46 L780,72 L1180,40 L1440,68 L1440,80 L0,80 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- NUESTRO TRABAJO -->
+    <section id="trabajo" class="section-warm">
+      <div class="container work-grid">
+        <!-- SLOT FOTO REAL TRABAJO APICOLA -->
+        <!-- Para poner tu foto real: añade "has-image" y usa <img src="img/colmenar-salce.jpg" alt="Trabajo apícola artesanal en Vuelo 08"> -->
+        <div class="photo-slot work-photo">
+          <div class="photo-slot-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="4" width="18" height="16" rx="3"/>
+              <circle cx="8.5" cy="9.5" r="1.5"/>
+              <path d="M21 16l-5-5L5 20"/>
+            </svg>
+            <span class="photo-slot-title">Foto real del colmenar o extracción</span>
+            <span class="photo-slot-hint">Sustituir por imagen real de vuestras colmenas o sala de extracción en Salce</span>
+          </div>
+        </div>
+
+        <div>
+          <span class="section-kicker">Quiénes somos y cómo trabajamos</span>
+          <h2>Apicultura artesanal en la Cordillera Cantábrica</h2>
+          <p style="color: var(--text-muted); margin-top: 0.75rem;">
+            Comenzamos nuestra andadura en <strong>2021</strong> en la localidad de <strong>Salce (León)</strong>. Trabajamos de forma cercana, cuidando cada colmena y respetando los ritmos de la montaña para obtener productos auténticos y sin artificios.
+          </p>
+
+          <div class="values-list">
+            <div class="value-item">
+              <span class="value-dot" style="background: var(--gold);"></span>
+              <div>
+                <strong>Totalmente naturales, de la colmena al consumidor</strong>
+                <p style="font-size: 0.92rem; color: var(--text-muted);">Extracción y envasado artesanal en nuestras instalaciones de Salce, conservando todo el carácter floral de la montaña leonesa.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-dot" style="background: var(--terracotta);"></span>
+              <div>
+                <strong>Solo vendemos nuestra propia cosecha</strong>
+                <p style="font-size: 0.92rem; color: var(--text-muted);">Toda la miel y el polen proceden exclusivamente de nuestras ~350 colmenas ubicadas en un entorno libre de contaminación y pesticidas.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-dot" style="background: var(--mountain-green);"></span>
+              <div>
+                <strong>Te ayudamos a planificar tu visita a la zona</strong>
+                <p style="font-size: 0.92rem; color: var(--text-muted);">Además de conocer nuestras colmenas, te orientamos para descubrir Salce, los valles de Omaña y Luna y otras actividades de montaña.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESCAPARATE DE PRODUCTOS Y EXPERIENCIAS -->
+    <section id="productos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Escaparate Vuelo 08</span>
+          <h2>Nuestros productos y visitas al colmenar</h2>
+          <p>
+            Explora lo que elaboramos en Salce. Pulsa en <strong>«Consultar precio»</strong> en cualquier producto o experiencia para abrir una consulta rápida directa por WhatsApp.
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <!-- 1. MIEL DE MONTAÑA -->
+          <article class="card">
+            <!-- Sustituir placeholder por <img src="img/miel-montana.jpg" alt="Miel de montaña Vuelo 08"> y añadir clase "has-image" -->
+            <div class="photo-slot card-photo">
+              <div class="photo-slot-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="3"/>
+                  <circle cx="8.5" cy="9.5" r="1.5"/>
+                  <path d="M21 16l-5-5L5 20"/>
+                </svg>
+                <span class="photo-slot-title">Foto real · Miel de montaña</span>
+                <span class="photo-slot-hint">Tarros de 1 kg y 440 g (<code>img/miel-montana.jpg</code>)</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Cosecha propia</span>
+              <h3>Miel de montaña</h3>
+              <p>
+                Miel oscura, intensa y aromática, con origen polínico de <strong>brezo, escoba, calluna y mielato de roble</strong> de la montaña de León.
+              </p>
+              <div class="formats">
+                <span class="format-chip">Tarro de 1 kg</span>
+                <span class="format-chip">Tarro de 440 g</span>
+              </div>
+              <div class="card-footer">
+                <span class="price-label">Consultar precio</span>
+                <button type="button" class="btn btn-primary" onclick="openConsultModal('Miel de montaña (Tarro 1 kg / 440 g)')">
+                  Consultar precio
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. POLEN MULTIFLORAL -->
+          <article class="card">
+            <!-- Sustituir placeholder por <img src="img/polen-multifloral.jpg" alt="Polen multifloral Vuelo 08"> y añadir clase "has-image" -->
+            <div class="photo-slot card-photo">
+              <div class="photo-slot-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="3"/>
+                  <circle cx="8.5" cy="9.5" r="1.5"/>
+                  <path d="M21 16l-5-5L5 20"/>
+                </svg>
+                <span class="photo-slot-title">Foto real · Polen multifloral</span>
+                <span class="photo-slot-hint">Tarro de 300 g (<code>img/polen.jpg</code>)</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">100 % natural</span>
+              <h3>Polen multifloral</h3>
+              <p>
+                Recogido en praderas y montes libres de pesticidas, fundamentalmente de <strong>escoba, brezo, amapola y zarzamora</strong>.
+              </p>
+              <div class="formats">
+                <span class="format-chip">Tarro de 300 g</span>
+              </div>
+              <div class="card-footer">
+                <span class="price-label">Consultar precio</span>
+                <button type="button" class="btn btn-primary" onclick="openConsultModal('Polen multifloral (Tarro 300 g)')">
+                  Consultar precio
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. VELAS DE CERA -->
+          <article class="card">
+            <!-- Sustituir placeholder por <img src="img/velas-cera.jpg" alt="Velas de cera natural Vuelo 08"> y añadir clase "has-image" -->
+            <div class="photo-slot card-photo">
+              <div class="photo-slot-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="3"/>
+                  <circle cx="8.5" cy="9.5" r="1.5"/>
+                  <path d="M21 16l-5-5L5 20"/>
+                </svg>
+                <span class="photo-slot-title">Foto real · Velas de cera</span>
+                <span class="photo-slot-hint">Vela pequeña y vela grande (<code>img/velas.jpg</code>)</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Artesanía de colmena</span>
+              <h3>Velas de cera</h3>
+              <p>
+                Velas elaboradas de forma artesanal con cera de abeja natural, aroma cálido y acabado tradicional.
+              </p>
+              <div class="formats">
+                <span class="format-chip">Vela pequeña</span>
+                <span class="format-chip">Vela grande</span>
+              </div>
+              <div class="card-footer">
+                <span class="price-label">Consultar precio</span>
+                <button type="button" class="btn btn-primary" onclick="openConsultModal('Velas de cera (Pequeña / Grande)')">
+                  Consultar precio
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. DETALLES PERSONALIZADOS -->
+          <article class="card">
+            <!-- Sustituir placeholder por <img src="img/detalles-personalizados.jpg" alt="Detalles personalizados Vuelo 08"> y añadir clase "has-image" -->
+            <div class="photo-slot card-photo">
+              <div class="photo-slot-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="3"/>
+                  <circle cx="8.5" cy="9.5" r="1.5"/>
+                  <path d="M21 16l-5-5L5 20"/>
+                </svg>
+                <span class="photo-slot-title">Foto real · Detalles personalizados</span>
+                <span class="photo-slot-hint">Lotes de regalo para eventos (<code>img/detalles.jpg</code>)</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">A medida para eventos</span>
+              <h3>Detalles personalizados</h3>
+              <p>
+                Preparamos detalles de regalo totalmente personalizados combinando <strong>miel, polen y velas</strong> para celebraciones, bodas o encargos especiales.
+              </p>
+              <div class="formats">
+                <span class="format-chip">Miel + Polen + Velas</span>
+                <span class="format-chip">Presentación a medida</span>
+              </div>
+              <div class="card-footer">
+                <span class="price-label">Consultar precio</span>
+                <button type="button" class="btn btn-primary" onclick="openConsultModal('Detalles personalizados para eventos')">
+                  Consultar precio
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. VISITA AL COLMENAR -->
+          <article class="card">
+            <!-- Sustituir placeholder por <img src="img/visita-colmenar.jpg" alt="Visita al colmenar Vuelo 08 en Salce"> y añadir clase "has-image" -->
+            <div class="photo-slot card-photo">
+              <div class="photo-slot-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="3"/>
+                  <circle cx="8.5" cy="9.5" r="1.5"/>
+                  <path d="M21 16l-5-5L5 20"/>
+                </svg>
+                <span class="photo-slot-title">Foto real · Visita al colmenar</span>
+                <span class="photo-slot-hint">Experiencia en Salce (<code>img/visita.jpg</code>)</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag season">Finales de marzo a finales de septiembre</span>
+              <h3>Visita al colmenar</h3>
+              <p>
+                Visita nuestras instalaciones en Salce y sumérgete en el mundo de las abejas conociendo de cerca nuestras colmenas y cómo trabajamos.
+              </p>
+              <div class="formats">
+                <span class="format-chip">Temporada: finales marzo – septiembre</span>
+                <span class="format-chip">Grupos hasta 16 pers.</span>
+              </div>
+              <div class="card-footer">
+                <span class="price-label">Consultar precio</span>
+                <button type="button" class="btn btn-primary" onclick="openConsultModal('Visita al colmenar en Salce')">
+                  Consultar precio
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- A QUIEN ACOMPAÑAMOS -->
+    <section id="experiencias" class="section-warm">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Para cada ocasión</span>
+          <h2>Pensado para quienes valoran lo auténtico</h2>
+          <p>
+            Tanto si buscas miel de montaña para casa como si vienes de escapada por León, adaptamos nuestra atención a cada visita o encargo.
+          </p>
+        </div>
+
+        <div class="audience-grid">
+          <div class="audience-card">
+            <h3>Parejas de escapada</h3>
+            <p>
+              Una experiencia tranquila en Salce para desconectar en plena montaña leonesa, conocer el mundo de las abejas y llevarte miel recién salida de la colmena.
+            </p>
+          </div>
+          <div class="audience-card">
+            <h3>Familias</h3>
+            <p>
+              Miel y polen 100 % naturales para el día a día en casa, además de una visita didáctica y cercana para descubrir cómo viven y trabajan las abejas.
+            </p>
+          </div>
+          <div class="audience-card">
+            <h3>Grupos de hasta 16 personas</h3>
+            <p>
+              Ideal para grupos de amigos o clubes de senderismo que recorren la Cordillera Cantábrica y quieren combinar ruta, visita por el pueblo y parada en el colmenar.
+            </p>
+          </div>
+        </div>
+
+        <div class="season-banner">
+          <div>
+            <strong>Calendario de visitas al colmenar:</strong> realizamos las visitas desde <strong>finales de marzo hasta finales de septiembre</strong>, respetando el ciclo natural de las abejas y el clima de montaña.
+          </div>
+          <button type="button" class="btn btn-secondary" onclick="openConsultModal('Planificar visita al colmenar / zona de Salce')">
+            Consultar fechas
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="section-kicker">Hablemos</span>
+            <h2>Consulta precios, formatos o disponibilidad de visita</h2>
+            <p style="color: var(--text-muted); margin-top: 0.65rem;">
+              No realizamos venta automática por pasarela: atendemos cada consulta de forma personal para confirmarte disponibilidad, opciones de envío o ayudarte a organizar tu visita a Salce.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <span><strong>WhatsApp / Teléfono:</strong> <a href="https://wa.me/34633029392" target="_blank" rel="noopener">633 029 392</a></span>
+              </div>
+              <div class="contact-item">
+                <span><strong>Correo electrónico:</strong> <a href="mailto:gsua94@gmail.com">gsua94@gmail.com</a></span>
+              </div>
+              <div class="contact-item">
+                <span><strong>Ubicación:</strong> Salce (24132), Montaña de León · Cordillera Cantábrica</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="background: var(--bg-cream); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem;">
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.45rem;">Consulta rápida por WhatsApp</h3>
+            <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 1.2rem;">
+              Elige el producto o la visita que te interesa y abre un mensaje listo para enviar a nuestro WhatsApp.
+            </p>
+            <button type="button" class="btn btn-whatsapp" style="width: 100%;" onclick="openConsultModal('Consulta general')">
+              Abrir consulta rápida
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: #fff; font-family: 'Fraunces', serif; font-size: 1.1rem;">Vuelo 08</strong> · Apicultura artesana en Salce (León) desde 2021
+      </div>
+      <div>
+        Tel. / WhatsApp: 633 029 392 · Email: gsua94@gmail.com
+      </div>
+    </div>
+  </footer>
+
+  <!-- VENTANA RÁPIDA DE CONSULTA (MODAL) -->
+  <div id="consultModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="handleBackdropClick(event)">
+    <div class="modal">
+      <button type="button" class="modal-close" aria-label="Cerrar ventana" onclick="closeConsultModal()">&times;</button>
+      <h3 id="modalTitle">Consultar precio</h3>
+      <p class="modal-subtitle">
+        Completa estos datos y se abrirá WhatsApp con tu consulta lista para enviar a <strong>Vuelo 08</strong>.
+      </p>
+
+      <form id="consultForm" onsubmit="sendToWhatsApp(event)">
+        <div class="form-group">
+          <label for="productSelect">Producto o experiencia</label>
+          <select id="productSelect" name="producto">
+            <option value="Miel de montaña (Tarro 1 kg / 440 g)">Miel de montaña (Tarro 1 kg / 440 g)</option>
+            <option value="Polen multifloral (Tarro 300 g)">Polen multifloral (Tarro 300 g)</option>
+            <option value="Velas de cera (Pequeña / Grande)">Velas de cera (Pequeña / Grande)</option>
+            <option value="Detalles personalizados para eventos">Detalles personalizados para eventos</option>
+            <option value="Visita al colmenar en Salce">Visita al colmenar en Salce (finales marzo – septiembre)</option>
+            <option value="Planificar visita al colmenar / zona de Salce">Planificar visita al colmenar / zona de Salce</option>
+            <option value="Consulta general">Consulta general sobre Vuelo 08</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="clientName">Tu nombre</label>
+          <input type="text" id="clientName" name="nombre" placeholder="Ej. Laura" required />
+        </div>
+
+        <div class="form-group">
+          <label for="clientDetails">Formato, cantidad o fecha aproximada</label>
+          <input type="text" id="clientDetails" name="detalles" placeholder="Ej. 2 tarros de 1 kg / Visita para 4 personas en mayo" />
+        </div>
+
+        <div class="form-group">
+          <label for="clientMessage">Mensaje adicional (opcional)</label>
+          <textarea id="clientMessage" name="mensaje" rows="3" placeholder="Cuéntanos si necesitas envío, personalización o información sobre la zona..."></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+            Enviar consulta por WhatsApp
+          </button>
+          <button type="button" class="btn btn-secondary" style="width: 100%;" onclick="copyConsultText()">
+            Copiar texto de la consulta
+          </button>
+          <div id="copyFeedback" class="copy-feedback"></div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_PHONE = "34633029392";
+    const modal = document.getElementById("consultModal");
+    const productSelect = document.getElementById("productSelect");
+    const copyFeedback = document.getElementById("copyFeedback");
+
+    function openConsultModal(selectedItem) {
+      copyFeedback.textContent = "";
+      if (selectedItem) {
+        let matched = false;
+        for (let i = 0; i < productSelect.options.length; i++) {
+          if (productSelect.options[i].value === selectedItem) {
+            productSelect.selectedIndex = i;
+            matched = true;
+            break;
+          }
+        }
+        if (!matched) {
+          const opt = document.createElement("option");
+          opt.value = selectedItem;
+          opt.textContent = selectedItem;
+          productSelect.appendChild(opt);
+          productSelect.value = selectedItem;
+        }
+      }
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeConsultModal() {
+      modal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function handleBackdropClick(event) {
+      if (event.target === modal) {
+        closeConsultModal();
+      }
+    }
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && modal.classList.contains("open")) {
+        closeConsultModal();
+      }
+    });
+
+    function buildConsultMessage() {
+      const producto = productSelect.value.trim();
+      const nombre = document.getElementById("clientName").value.trim();
+      const detalles = document.getElementById("clientDetails").value.trim();
+      const mensaje = document.getElementById("clientMessage").value.trim();
+
+      let lines = [
+        "¡Hola Vuelo 08! Me gustaría consultar precio e información:",
+        "• Interés: " + producto
+      ];
+
+      if (nombre) lines.push("• Nombre: " + nombre);
+      if (detalles) lines.push("• Formato / cantidad / fecha: " + detalles);
+      if (mensaje) lines.push("• Mensaje: " + mensaje);
+
+      return lines.join("\n");
+    }
+
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+      const text = buildConsultMessage();
+      const url = "https://wa.me/" + WHATSAPP_PHONE + "?text=" + encodeURIComponent(text);
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    function copyConsultText() {
+      const text = buildConsultMessage();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          copyFeedback.textContent = "Texto copiado al portapapeles.";
+        }).catch(() => {
+          copyFeedback.textContent = "No se pudo copiar automáticamente.";
+        });
+      } else {
+        copyFeedback.textContent = "Tu navegador no permite copia automática.";
+      }
+    }
+  </script>
+</body>
+</html>
